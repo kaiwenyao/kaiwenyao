@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kaiwen Yao's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  : 3668, Total PRs: 730, Total Issues: 64, Contributed to (last year): 30</desc>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  : 3692, Total PRs: 730, Total Issues: 64, Contributed to (last year): 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 92.16158921098076;
+        stroke-dashoffset: 92.10722163929249;
       }
     }
   
